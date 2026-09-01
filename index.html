@@ -1,0 +1,218 @@
+HTML
+
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dilemas Digitais</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+    background-color: #f5f5dc;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #183C63;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 30px 20px;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.subtitulo {
+    font-size: 0.95rem;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.botoes-topo {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+/* Estrutura retangular para os posts */
+article {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 40px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.artigo-autor {
+    font-weight: bold;
+}
+
+.imagem {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+button {
+    cursor: pointer;
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #ffffff;
+    font-weight: bold;
+}
+
+/* Estilização individual para cada dilema */
+.post-privacidade {
+    background-color: #1d3557;
+    color: #ffffff;
+    border-top: 5px solid #457b9d;
+    border-bottom: 5px solid #457b9d;
+}
+
+.post-privacidade h2 {
+    color: #a8dadc;
+}
+
+.post-fakenews {
+    background-color: #2b2d42;
+    color: #ffffff;
+    border-top: 5px solid #d90429;
+    border-bottom: 5px solid #d90429;
+}
+
+.post-fakenews h2 {
+    color: #ef233c;
+}
+
+.post-bem-estar {
+    background-color: #2a9d8f;
+    color: #ffffff;
+    border-top: 5px solid #e76f51;
+    border-bottom: 5px solid #e76f51;
+}
+
+.post-bem-estar h2 {
+    color: #e9c46a;
+}
+
+.post-sustentabilidade {
+    background-color: #38b000;
+    color: #ffffff;
+    border-top: 5px solid #004b23;
+    border-bottom: 5px solid #004b23;
+}
+
+.post-sustentabilidade h2 {
+    color: #ccff33;
+}
+
+footer {
+    background-color: #183C63;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Dilemas Digitais</h1>
+        <p class="subtitulo">vem ficar por dentro dessas novidade</p>
+        <div class="botoes-topo">
+            <button>❤️ <span>0</span></button>
+            <button>👍 <span>0</span></button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Dilema 1: Privacidade de Dados -->
+        <article class="post-privacidade">
+            <div class="conteudo-post">
+                <h2>Privacidade e Vazamento de Dados</h2>
+                <p class="artigo-autor">Por: Alexandra</p>
+                <p><strong>O Dilema:</strong> Como proteger seus dados pessoais e senhas em uma rede cheia de rastreadores e vazamentos constantes?</p>
+                <p><strong>A Solução:</strong> Utilize autenticação em duas etapas (2FA), gerenciadores de senhas seguros e revise as permissões de privacidade das suas redes sociais regularmente.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👎 <span>0</span></button>
+            </div>
+            <div>
+                <img src="anupam-raisim-kerketta-2RUSOSHt7wQ-unsplash.svg" alt="Ilustração sobre Privacidade" class="imagem">
+            </div>
+        </article>
+
+        <!-- Dilema 2: Desinformação e Fake News -->
+        <article class="post-fakenews">
+            <div class="conteudo-post">
+                <h2>Desinformação e Fake News</h2>
+                <p class="artigo-autor">Por: Alexandra</p>
+                <p><strong>O Dilema:</strong> A rápida contaminação da internet por dados falsos que distorcem fatos e geram confusão na sociedade.</p>
+                <p><strong>A Solução:</strong> Cheque sempre as fontes primárias, busque fatos em agências independentes de checagem e evite compartilhar mensagens sensacionalistas sem verificação.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👎 <span>0</span></button>
+            </div>
+            <div>
+                <img src="anupam-raisim-kerketta-2RUSOSHt7wQ-unsplash.svg" alt="Ilustração sobre Fake News" class="imagem">
+            </div>
+        </article>
+
+        <!-- Dilema 3: Uso Excessivo de Telas -->
+        <article class="post-bem-estar">
+            <div class="conteudo-post">
+                <h2>Cansaço Digital e Bem-estar</h2>
+                <p class="artigo-autor">Por: Alexandra</p>
+                <p><strong>O Dilema:</strong> O tempo excessivo conectado gerando ansiedade, falta de foco e problemas no sono.</p>
+                <p><strong>A Solução:</strong> Estabeleça limites de tempo diários para aplicativos, faça pausas regulares (técnica 20-20-20) e desconecte-se das telas antes de dormir.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👎 <span>0</span></button>
+            </div>
+            <div>
+                <img src="anupam-raisim-kerketta-2RUSOSHt7wQ-unsplash.svg" alt="Ilustração sobre Bem-estar" class="imagem">
+            </div>
+        </article>
+
+        <!-- Dilema 4: Pegada de Carbono Digital -->
+        <article class="post-sustentabilidade">
+            <div class="conteudo-post">
+                <h2>Sustentabilidade no Mundo Digital</h2>
+                <p class="artigo-autor">Por: Alexandra</p>
+                <p><strong>O Dilema:</strong> O alto consumo de energia necessário para manter servidores de dados, nuvens e serviços de streaming online.</p>
+                <p><strong>A Solução:</strong> Faça limpezas periódicas de e-mails antigos, reduza o armazenamento desnecessário em nuvem e prefira resoluções adequadas para vídeos do dia a dia.</p>
+                <button>❤️ <span>0</span></button>
+                <button>👎 <span>0</span></button>
+            </div>
+            <div>
+                <img src="anupam-raisim-kerketta-2RUSOSHt7wQ-unsplash.svg" alt="Ilustração sobre Sustentabilidade" class="imagem">
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>© 2026 Dilemas Digitais | Desenvolvido por Alexandra</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
